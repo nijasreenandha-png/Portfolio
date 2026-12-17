@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nija.R | BCA Student Portfolio</title>
+  <meta name="description" content="Portfolio of Nija.R, a first-year BCA student at Jain University, Kochi.">
+  <!-- All styling lives in css/style.css, all behaviour in js/script.js -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="logo" aria-label="Nija.R home">Nija<span>.R</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#activities">Activities</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch between dark and light mode">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero">
+      <!-- Drifting glow orbs (decoration only) -->
+      <div class="orbs" aria-hidden="true"><i class="orb orb-1"></i><i class="orb orb-2"></i><i class="orb orb-3"></i></div>
+      <!-- Floating programming symbols (decoration only) -->
+      <div class="floaters" aria-hidden="true">
+        <span style="left:8%;top:22%;animation-delay:0s">&lt;/&gt;</span>
+        <span style="left:84%;top:18%;animation-delay:1.2s">{ }</span>
+        <span style="left:72%;top:72%;animation-delay:2.4s">#include</span>
+        <span style="left:14%;top:70%;animation-delay:.6s">print()</span>
+        <span style="left:46%;top:88%;animation-delay:3s">0101</span>
+        <span style="left:30%;top:12%;animation-delay:1.8s">if (x)</span>
+        <span style="left:92%;top:50%;animation-delay:2.1s">;</span>
+        <span style="left:4%;top:46%;animation-delay:3.6s">def</span>
+        <span style="left:58%;top:8%;animation-delay:.9s">[ ]</span>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="hero-hello">Hi, I'm</p>
+          <h1>Nija.R</h1>
+          <p class="hero-role">BCA 1st-Year Student · <span id="typing" aria-live="off"></span><span class="cursor">|</span></p>
+          <p class="hero-college">Jain University, Kochi</p>
+          <p class="hero-intro">An enthusiastic BCA student passionate about programming, technology, problem-solving, and building creative digital solutions. Currently exploring the world of computer science and developing practical skills through projects and continuous learning.</p>
+          <div class="hero-buttons">
+            <!-- Put your resume PDF next to index.html and name it resume.pdf -->
+            <a href="resume.pdf" download class="btn btn-primary" id="resumeBtn">Download Resume</a>
+            <a href="#projects" class="btn btn-outline">View My Projects</a>
+          </div>
+          <div class="social-links">
+            <a href="https://github.com/your-username" target="_blank" rel="noopener" class="social">GitHub</a>
+            <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener" class="social">LinkedIn</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <div class="orbit" aria-hidden="true"><i>&lt;/&gt;</i><i>{ }</i><i>py</i></div>
+          <!-- Replace this placeholder with your photo: images/profile.jpg -->
+          <img id="profileImg" alt="Profile photo placeholder for Nija.R"
+               src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect width='300' height='300' fill='%231C2541'/%3E%3Ccircle cx='150' cy='115' r='55' fill='%23B8C1D1'/%3E%3Cpath d='M45 290c0-65 47-100 105-100s105 35 105 100z' fill='%23B8C1D1'/%3E%3C/svg%3E">
+        </div>
+      </div>
+    </section>
+
+    <!-- Scrolling strip of technologies (filled by script.js) -->
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"></div></div>
+
+    <!-- ============ ABOUT + EDUCATION ============ -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">About me</h2>
+        <div class="about-grid">
+          <div class="reveal">
+            <!-- EDIT: replace these paragraphs with your own story -->
+            <p>I'm a first-year BCA student at Jain University, Kochi. I'm at the start of my computer science journey and I'm enjoying every new concept I learn.</p>
+            <p><strong>Why BCA?</strong> I like building things and solving problems, and BCA gives me a strong base in programming and computing. <em>(Edit this in your own words.)</em></p>
+            <p><strong>Interests:</strong> Python and web development are what I'm exploring most right now, along with problem solving and logic.</p>
+            <p><strong>Learning goals:</strong> Get comfortable with data structures and algorithms, build one new project each semester, and join coding events.</p>
+            <p><strong>Career aspiration:</strong> To grow into a software professional, and continue to higher studies such as MCA if I find the right path.</p>
+          </div>
+          <div class="reveal">
+            <h3>Education</h3>
+            <ol class="timeline" id="educationTimeline"></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2 class="section-title reveal">Technical skills</h2>
+        <p class="section-sub reveal">Edit the level with the slider, remove what you haven't learned yet with ✕, and add new skills below. Changes are saved in your browser.</p>
+        <div id="skillsGrid" class="skills-grid"></div>
+        <form class="add-skill reveal" id="addSkillForm">
+          <select id="newSkillGroup" aria-label="Skill group"></select>
+          <input type="text" id="newSkillName" placeholder="New skill, e.g. C++" aria-label="Skill name" required>
+          <button class="btn btn-primary" type="submit">Add skill</button>
+          <button class="btn btn-outline" type="button" id="resetSkills">Reset skills</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ ACHIEVEMENTS ============ -->
+    <section id="achievements" class="section achievements">
+      <div class="container">
+        <h2 class="section-title reveal">Achievements</h2>
+        <p class="section-sub reveal">Every card marked <b>Sample</b> is a placeholder. Replace it with something you have genuinely done, or delete it.</p>
+        <div class="filters reveal" id="achFilters" role="group" aria-label="Filter achievements"></div>
+        <div class="ach-grid" id="achGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section alt">
+      <div class="container">
+        <h2 class="section-title reveal">Projects</h2>
+        <p class="section-sub reveal">Project ideas for a first-year student. Click a card to see more, and swap in your own links when each one is done.</p>
+        <div class="card-grid" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATIONS ============ -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Certifications</h2>
+        <p class="section-sub reveal">Placeholders only. Add the real certificate image to <code>images/</code> and its title, issuer and date in <code>script.js</code>.</p>
+        <div class="card-grid" id="certGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ ACTIVITIES ============ -->
+    <section id="activities" class="section alt">
+      <div class="container">
+        <h2 class="section-title reveal">Workshops and activities</h2>
+        <ol class="timeline wide" id="activityTimeline"></ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Get in touch</h2>
+        <div class="contact-grid">
+          <div class="reveal">
+            <p>Want to talk about a project, a study group or an opportunity? Write to me.</p>
+            <ul class="contact-list">
+              <li><b>Email:</b> <a href="mailto:your-email@example.com" id="contactEmail">your-email@example.com</a></li>
+              <li><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener">linkedin.com/in/your-username</a></li>
+              <li><b>GitHub:</b> <a href="https://github.com/your-username" target="_blank" rel="noopener">github.com/your-username</a></li>
+              <li><b>Location:</b> Kochi, Kerala, India</li>
+            </ul>
+          </div>
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <label>Name <input type="text" id="cName" autocomplete="name"></label>
+            <small class="error" id="eName"></small>
+            <label>Email <input type="email" id="cEmail" autocomplete="email"></label>
+            <small class="error" id="eEmail"></small>
+            <label>Subject <input type="text" id="cSubject"></label>
+            <small class="error" id="eSubject"></small>
+            <label>Message <textarea id="cMessage" rows="5"></textarea></label>
+            <small class="error" id="eMessage"></small>
+            <button class="btn btn-primary" type="submit">Open in my email app</button>
+            <p class="form-note" id="formNote">This site has no server, so the form opens your email app with the message filled in.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Nija.R · Built with HTML, CSS and JavaScript</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <!-- Certificate preview window -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close preview">✕</button>
+      <h3 id="modalTitle"></h3>
+      <div class="modal-img" id="modalImg">Certificate image placeholder</div>
+      <p id="modalMeta"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
